@@ -1,0 +1,238 @@
+:root {
+  --bg-main: #ccff00;       /* Lime Neon / Electric Green */
+  --bg-accent: #00ff88;     /* Mint / Emerald Accent */
+  --bg-card: #ffffff;       /* Pure White */
+  --text-dark: #000000;     /* Pure Black */
+  --border-thick: 4px solid #000000;
+  --shadow-hard: 5px 5px 0px #000000;
+  --shadow-hard-lg: 8px 8px 0px #000000;
+  --shadow-active: 2px 2px 0px #000000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+p, span, li, button, input {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 700;
+}
+
+.btn-neo {
+  background: var(--bg-accent);
+  color: var(--text-dark);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.1s ease;
+}
+
+.btn-neo:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0px #000000;
+}
+
+.btn-neo:active {
+  transform: translate(3px, 3px);
+  box-shadow: var(--shadow-active);
+}
+
+.badge {
+  background: #000;
+  color: #fff;
+  padding: 4px 12px;
+  display: inline-block;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+header {
+  background: var(--bg-card);
+  border-bottom: var(--border-thick);
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: var(--bg-main);
+  padding: 4px 12px;
+  border: var(--border-thick);
+  box-shadow: 3px 3px 0px #000;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border: 2px solid transparent;
+}
+
+nav a:hover {
+  background: var(--bg-accent);
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0px #000;
+}
+
+.hero {
+  padding: 80px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 4.5rem;
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px 0px #fff;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  background: var(--bg-card);
+  padding: 15px;
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  background: var(--bg-accent);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard-lg);
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.products {
+  padding: 60px 5%;
+  background: var(--bg-card);
+  border-top: var(--border-thick);
+  border-bottom: var(--border-thick);
+}
+
+.section-title {
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: var(--bg-main);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-hard);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-img {
+  width: 100%;
+  height: 220px;
+  background: #eee;
+  border: var(--border-thick);
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.product-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-weight: 900;
+  background: #fff;
+  padding: 4px 8px;
+  border: 2px solid #000;
+  display: inline-block;
+  margin-bottom: 15px;
+  width: fit-content;
+}
+
+footer {
+  background: #000;
+  color: #fff;
+  padding: 40px 5%;
+  text-align: center;
+}
+
+footer p {
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+
+  nav ul {
+    display: none;
+  }
+}
